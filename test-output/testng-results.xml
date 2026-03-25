@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-04T13:29:57 IST" name="Suite" finished-at="2026-02-04T13:30:35 IST" duration-ms="38339">
+    <groups>
+    </groups>
+    <test started-at="2026-02-04T13:29:57 IST" name="Test" finished-at="2026-02-04T13:30:35 IST" duration-ms="38339">
+      <class name="testpackage.Cartpagetest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testpackage.Cartpagetest@3857f613]" started-at="2026-02-04T13:30:20 IST" name="setup" finished-at="2026-02-04T13:30:24 IST" duration-ms="4220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:testpackage.Cartpagetest@3857f613]" started-at="2026-02-04T13:30:24 IST" name="objmethod" finished-at="2026-02-04T13:30:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="formtest()[pri:0, instance:testpackage.Cartpagetest@3857f613]" started-at="2026-02-04T13:30:24 IST" name="formtest" finished-at="2026-02-04T13:30:35 IST" duration-ms="11183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- formtest -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:testpackage.Cartpagetest@3857f613]" started-at="2026-02-04T13:30:35 IST" name="objmethod" finished-at="2026-02-04T13:30:35 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="screenshottest()[pri:0, instance:testpackage.Cartpagetest@3857f613]" started-at="2026-02-04T13:30:35 IST" name="screenshottest" finished-at="2026-02-04T13:30:35 IST" duration-ms="211" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- screenshottest -->
+      </class> <!-- testpackage.Cartpagetest -->
+      <class name="testpackage.Swagtestlogin">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testpackage.Swagtestlogin@4116aac9]" started-at="2026-02-04T13:29:57 IST" name="setup" finished-at="2026-02-04T13:30:02 IST" duration-ms="4659" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:testpackage.Swagtestlogin@4116aac9]" started-at="2026-02-04T13:30:02 IST" name="objmethod" finished-at="2026-02-04T13:30:02 IST" duration-ms="178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="loginvalidation()[pri:1, instance:testpackage.Swagtestlogin@4116aac9]" started-at="2026-02-04T13:30:02 IST" name="loginvalidation" finished-at="2026-02-04T13:30:05 IST" duration-ms="3676" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginvalidation -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:testpackage.Swagtestlogin@4116aac9]" started-at="2026-02-04T13:30:05 IST" name="objmethod" finished-at="2026-02-04T13:30:05 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="logincheck()[pri:2, instance:testpackage.Swagtestlogin@4116aac9]" started-at="2026-02-04T13:30:05 IST" name="logincheck" finished-at="2026-02-04T13:30:05 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logincheck -->
+      </class> <!-- testpackage.Swagtestlogin -->
+      <class name="testpackage.Homepagetest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testpackage.Homepagetest@489115ef]" started-at="2026-02-04T13:30:05 IST" name="setup" finished-at="2026-02-04T13:30:09 IST" duration-ms="3141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:testpackage.Homepagetest@489115ef]" started-at="2026-02-04T13:30:09 IST" name="objmethod" finished-at="2026-02-04T13:30:09 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="Validation()[pri:1, instance:testpackage.Homepagetest@489115ef]" started-at="2026-02-04T13:30:09 IST" name="Validation" finished-at="2026-02-04T13:30:09 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Validation -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:testpackage.Homepagetest@489115ef]" started-at="2026-02-04T13:30:09 IST" name="objmethod" finished-at="2026-02-04T13:30:09 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+        <test-method signature="dropdowntest()[pri:2, instance:testpackage.Homepagetest@489115ef]" started-at="2026-02-04T13:30:09 IST" name="dropdowntest" finished-at="2026-02-04T13:30:16 IST" duration-ms="7488" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dropdowntest -->
+        <test-method signature="Carttest()[pri:3, instance:testpackage.Homepagetest@489115ef]" started-at="2026-02-04T13:30:16 IST" name="Carttest" finished-at="2026-02-04T13:30:20 IST" duration-ms="3387" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Carttest -->
+        <test-method is-config="true" signature="objmethod()[pri:0, instance:testpackage.Homepagetest@489115ef]" started-at="2026-02-04T13:30:16 IST" name="objmethod" finished-at="2026-02-04T13:30:16 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objmethod -->
+      </class> <!-- testpackage.Homepagetest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
